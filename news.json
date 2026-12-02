@@ -1,91 +1,5 @@
 {
  "weeks": {
-  "10": {
-   "WAS@NYG": {
-    "text": "Round one ended in a tie because Washington ran out of clock in overtime. Meanwhile, the Giants have covered six of eight.",
-    "source": "https://www.si.com/betting/commanders-vs-giants-prediction-odds-spread-injuries-trends-for-nfl-week-10-2026",
-    "published": "2026-11-09",
-    "tag": "Storyline"
-   },
-   "NE@DET": {
-    "text": "The Over is 6-0 in New England's last six games, while the Under is 3-0 in Detroit's last three. One streak dies in Munich.",
-    "source": "https://www.si.com/betting/patriots-vs-lions-prediction-odds-spread-injuries-trends-for-nfl-week-10-2026",
-    "published": "2026-11-09",
-    "tag": "Trend"
-   },
-   "BUF@NYJ": {
-    "text": "The Jets have allowed 26+ points in four straight losses, and Buffalo is 5-0 against the spread in the last five meetings. Rough neighborhood.",
-    "source": "https://www.si.com/betting/bills-vs-jets-prediction-odds-spread-injuries-trends-for-nfl-week-10-01m71kvg2c1j",
-    "published": "2026-11-10",
-    "tag": "Trend"
-   },
-   "CAR@NO": {
-    "text": "Saints DE Chase Young has eight sacks in eight games, second in the NFL. Panthers linemen, consider yourselves warned.",
-    "source": "https://www.si.com/betting/panthers-vs-saints-prediction-odds-spread-injuries-trends-for-nfl-week-10-2026",
-    "published": "2026-11-10",
-    "tag": "Hot"
-   },
-   "HOU@CLE": {
-    "text": "The Texans are 0-4 at home but 3-1 on the road. Lucky for them, they're in Cleveland, where the Browns are 3-0.",
-    "source": "https://www.si.com/betting/texans-vs-browns-prediction-odds-spread-injuries-trends-for-nfl-week-10-2026",
-    "published": "2026-11-10",
-    "tag": "Trend"
-   },
-   "JAX@TEN": {
-    "text": "Trevor Lawrence threw for 484 yards and five TDs in two games against the Titans last season. The 1-7 Titans remember.",
-    "source": "https://www.si.com/betting/jaguars-vs-titans-prediction-odds-spread-injuries-trends-for-nfl-week-10-2026",
-    "published": "2026-11-10",
-    "tag": "Storyline"
-   },
-   "KC@ATL": {
-    "text": "Bijan Robinson leads the NFL with 880 rushing yards, which is about the only thing the 3-6 Falcons are leading.",
-    "source": "https://www.si.com/betting/chiefs-vs-falcons-prediction-odds-spread-injuries-trends-for-nfl-week-10-2026",
-    "published": "2026-11-10",
-    "tag": "Hot"
-   },
-   "MIA@IND": {
-    "text": "Daniel Jones has thrown an interception in eight of nine games, including four straight. Dolphins DBs, bring your gloves.",
-    "source": "https://www.si.com/betting/dolphins-vs-colts-prediction-odds-spread-injuries-trends-for-nfl-week-10-2026",
-    "published": "2026-11-10",
-    "tag": "Cold"
-   },
-   "MIN@GB": {
-    "text": "Kyler Murray (hamstring) remains week-to-week, so Kirk Cousins starts at Lambeau. Packers fans know that face.",
-    "source": "https://www.thefantasyfootballers.com/news/647148/kyler-murray-remains-week-to-week/",
-    "published": "2026-11-11",
-    "tag": "Injury"
-   },
-   "LA@ARI": {
-    "text": "With Gardner Minshew doubtful, Carson Beck gets his first NFL start. The Rams' Puka Nacua is listed as doubtful.",
-    "source": "https://www.si.com/betting/rams-vs-cardinals-prediction-odds-spread-injuries-trends-for-nfl-week-10-2026",
-    "published": "2026-11-10",
-    "tag": "Injury"
-   },
-   "SEA@LV": {
-    "text": "Heisman winner Fernando Mendoza makes his first NFL start for the Raiders, while Seattle stays without Sam Darnold. Rookie welcome party, Vegas style.",
-    "source": "https://www.si.com/betting/seahawks-vs-raiders-prediction-odds-spread-injuries-trends-for-nfl-week-10-2026",
-    "published": "2026-11-10",
-    "tag": "Injury"
-   },
-   "SF@DAL": {
-    "text": "CeeDee Lamb dropped 195 receiving yards last week. Brock Purdy has a TD pass in eight straight. Defense is optional.",
-    "source": "https://www.yardbarker.com/nfl/articles/49ers_vs_cowboys_in_week_10_preview_plus_odds/s1_17111_44547215",
-    "published": "2026-11-11",
-    "tag": "Hot"
-   },
-   "PIT@CIN": {
-    "text": "Both teams are 6-2 riding four-game win streaks, with the AFC North lead on the line. Pittsburgh won the first one 30-27.",
-    "source": "https://www.nbcsportsbayarea.com/nfl/steelers-bengals-sunday-night-football-week-10-how-to-watch-nbc-peacock/1976670/",
-    "published": "2026-11-10",
-    "tag": "Storyline"
-   },
-   "LAC@BAL": {
-    "text": "The 0-8 Chargers are 0-7-1 against the spread. The Ravens are 2-7 ATS and without Lamar Jackson (IR). Something has to give.",
-    "source": "https://www.si.com/betting/chargers-vs-ravens-prediction-odds-spread-injuries-trends-for-nfl-week-10-01m741zk70e7",
-    "published": "2026-11-11",
-    "tag": "Trend"
-   }
-  },
   "11": {
    "IND@HOU": {
     "text": "The Texans are 0-4 against the spread at home and just blew a 17-0 lead to Cleveland. Vegas still has them as big favorites.",
@@ -263,7 +177,93 @@
     "published": "2026-11-29",
     "tag": "Trend"
    }
+  },
+  "13": {
+   "KC@LA": {
+    "text": "The Rams have won five straight with Puka Nacua and Davante Adams both on IR. Blake Corum is averaging 5.4 yards a carry. Rude.",
+    "source": "https://www.si.com/betting/chiefs-vs-rams-prediction-odds-spread-injuries-trends-for-nfl-week-13-2026",
+    "published": "2026-11-30",
+    "tag": "Hot"
+   },
+   "CIN@CLE": {
+    "text": "Joe Burrow, the NFL leader with 30 TD passes, is questionable with an ankle injury. Browns fans will be refreshing that report all week.",
+    "source": "https://www.si.com/betting/bengals-vs-browns-prediction-odds-spread-injuries-trends-for-nfl-week-13-01m8qwnd9cnw",
+    "published": "2026-12-01",
+    "tag": "Injury"
+   },
+   "DET@ATL": {
+    "text": "Jahmyr Gibbs leads the NFL with 1,303 rushing yards. The Falcons have lost four straight, all by at least 14. Brace yourself, Atlanta.",
+    "source": "https://www.si.com/betting/lions-vs-falcons-prediction-odds-spread-injuries-trends-for-nfl-week-13-01m8qwt3g7nj",
+    "published": "2026-12-01",
+    "tag": "Hot"
+   },
+   "GB@NO": {
+    "text": "The Under is 8-3 in Packers games, and the Saints just held Joe Burrow to 141 yards. Bring a pillow to this one.",
+    "source": "https://www.si.com/betting/packers-vs-saints-prediction-odds-spread-injuries-trends-for-nfl-week-13-01m8qwyh0d57",
+    "published": "2026-12-01",
+    "tag": "Trend"
+   },
+   "JAX@CHI": {
+    "text": "Caleb Williams is questionable for 9-2 Chicago, and the Over is 5-1 in both teams' last six. Scoreboard operator, stretch those fingers.",
+    "source": "https://www.si.com/betting/jaguars-vs-bears-prediction-odds-spread-injuries-trends-for-nfl-week-13-2026",
+    "published": "2026-12-01",
+    "tag": "Injury"
+   },
+   "LAC@TB": {
+    "text": "The Chargers are 1-10 and also 1-10 against the spread. Consistent! Tampa is 1-5 at home, so somebody's misery gets a break.",
+    "source": "https://www.si.com/betting/chargers-vs-buccaneers-prediction-odds-spread-injuries-trends-for-nfl-week-13-2026",
+    "published": "2026-12-01",
+    "tag": "Cold"
+   },
+   "SF@NYG": {
+    "text": "Brock Purdy is questionable, so Mac Jones could start for the 10-1 49ers. They're 8-3 against the spread no matter who's throwing.",
+    "source": "https://www.si.com/betting/49ers-vs-giants-prediction-odds-spread-injuries-trends-for-nfl-week-13-01m8qwgk8gc3",
+    "published": "2026-12-01",
+    "tag": "Injury"
+   },
+   "WAS@TEN": {
+    "text": "The Over is 6-0 in the Titans' last six, and SI calls their defense the worst in the NFL. Jayden Daniels is probably stretching already.",
+    "source": "https://www.si.com/betting/commanders-vs-titans-prediction-odds-spread-injuries-trends-for-nfl-week-13-2026",
+    "published": "2026-12-01",
+    "tag": "Trend"
+   },
+   "MIA@DEN": {
+    "text": "Denver hasn't won a game by more than 14 points all season. Miami has lost five straight. Something has to give at Mile High.",
+    "source": "https://www.si.com/betting/dolphins-vs-broncos-prediction-odds-spread-injuries-trends-for-nfl-week-13-01m8sc6xtaw9",
+    "published": "2026-12-01",
+    "tag": "Trend"
+   },
+   "PHI@ARI": {
+    "text": "The 4-7 Eagles are favored for the first time since September. The Cardinals are still winless at home. Low bar, meet lower bar.",
+    "source": "https://www.si.com/betting/eagles-vs-cardinals-prediction-odds-spread-injuries-trends-for-nfl-week-13-01m8scy5qg7t",
+    "published": "2026-12-01",
+    "tag": "Cold"
+   },
+   "BUF@NE": {
+    "text": "Drake Maye is out for New England, the only team to beat Buffalo. The Bills are 9-2 against the spread and holding a grudge.",
+    "source": "https://www.si.com/betting/bills-vs-patriots-prediction-odds-spread-injuries-trends-for-nfl-week-13-2026",
+    "published": "2026-12-01",
+    "tag": "Injury"
+   },
+   "CAR@MIN": {
+    "text": "Minnesota is 2-1 since signing Kirk Cousins, who has three TDs and three picks. The Under is 9-1 in the Vikings' last 10. Pack snacks.",
+    "source": "https://www.si.com/betting/panthers-vs-vikings-prediction-odds-spread-injuries-trends-for-nfl-week-13-2026",
+    "published": "2026-12-01",
+    "tag": "Trend"
+   },
+   "HOU@PIT": {
+    "text": "Aaron Rodgers got benched for Mason Rudolph, then took shots at Mike McCarthy. Pittsburgh still beat Denver 27-5. Never a dull week.",
+    "source": "https://www.si.com/betting/texans-vs-steelers-prediction-odds-spread-injuries-trends-for-nfl-week-13-2026",
+    "published": "2026-12-02",
+    "tag": "Storyline"
+   },
+   "DAL@SEA": {
+    "text": "Seattle hasn't topped 21 points in six straight games, yet it's 5-0 against the spread in the last five meetings with Dallas.",
+    "source": "https://www.si.com/betting/cowboys-vs-seahawks-prediction-odds-spread-injuries-trends-for-nfl-week-13-2026",
+    "published": "2026-12-02",
+    "tag": "Trend"
+   }
   }
  },
- "updatedAt": "2026-11-29T15:21:42+00:00"
+ "updatedAt": "2026-12-02T15:12:48+00:00"
 }
