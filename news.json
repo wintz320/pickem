@@ -1,85 +1,5 @@
 {
  "weeks": {
-  "11": {
-   "IND@HOU": {
-    "text": "The Texans are 0-4 against the spread at home and just blew a 17-0 lead to Cleveland. Vegas still has them as big favorites.",
-    "source": "https://www.si.com/betting/colts-vs-texans-prediction-odds-spread-injuries-trends-for-nfl-week-11-2026",
-    "published": "2026-11-16",
-    "tag": "Trend"
-   },
-   "ARI@KC": {
-    "text": "Carson Beck is out, so 40-year-old Josh Johnson starts for Arizona, his 15th NFL team. Arrowhead awaits.",
-    "source": "https://www.tsn.ca/nfl/article/cardinals-rule-out-rookie-beck-turn-to-40-year-old-johnson-vs-chiefs-n1-50553035/",
-    "published": "2026-11-21",
-    "tag": "Injury"
-   },
-   "BAL@CAR": {
-    "text": "Lamar Jackson is out and Jacoby Brissett starts: four different Ravens QBs in four games. Baltimore has lost five straight.",
-    "source": "https://www.panthers.com/news/know-your-foe-week-11-baltimore-ravens-carolina-panthers",
-    "published": "2026-11-18",
-    "tag": "Injury"
-   },
-   "JAX@NYG": {
-    "text": "The Giants haven't beaten Jacksonville at home since 2010. Trevor Lawrence and the 7-2 Jaguars would love to keep that going.",
-    "source": "https://www.giants.com/news/jacksonville-jaguars-week-11-john-harbaugh-jj-mccarthy-malachi-fields-arvell-reese-trevor-lawrence",
-    "published": "2026-11-20",
-    "tag": "Storyline"
-   },
-   "MIA@BUF": {
-    "text": "Kyle McCord is the fourth straight backup QB to face Buffalo, whose defense has allowed 28 points total in its last three games.",
-    "source": "https://www.buffalobills.com/news/top-storylines-for-bills-vs-dolphins-week-11",
-    "published": "2026-11-18",
-    "tag": "Hot"
-   },
-   "NO@CHI": {
-    "text": "The Bears scored 27+ in four straight wins with Caleb Williams, and now Kyle Monangai is back after missing five games. Good luck, Saints.",
-    "source": "https://www.chicagobears.com/news/bears-saints-game-preview-2026-week-11",
-    "published": "2026-11-21",
-    "tag": "Hot"
-   },
-   "TB@DET": {
-    "text": "Baker Mayfield (foot) will play against the Lions after a questionable week, per Ian Rapoport. The Bucs' gunslinger is back in the saddle.",
-    "source": "https://www.nbcsports.com/fantasy/football/player-news/2026-11-22/rapoport-mayfield-foot-will-play-vs-the-lions",
-    "published": "2026-11-22",
-    "tag": "Injury"
-   },
-   "TEN@DAL": {
-    "text": "Dallas gave up 584 yards to the 49ers and handed defensive play-calling to Mike Pettine. The Titans have averaged 27.3 points over four games.",
-    "source": "https://fieldlevelmedia.com/?p=504285",
-    "published": "2026-11-19",
-    "tag": "Cold"
-   },
-   "NYJ@LAC": {
-    "text": "Geno Smith plans to play through his ankle injury. The Jets offense has gone nine straight quarters without a touchdown, so no pressure.",
-    "source": "https://www.tsn.ca/nfl/article/jets-qb-smith-ankle-intends-to-play-vs-chargers-thats-the-plan-n1-50523800/",
-    "published": "2026-11-18",
-    "tag": "Cold"
-   },
-   "LV@DEN": {
-    "text": "Fernando Mendoza was sacked six times in his first start. Next up: a Denver defense with 26 sacks and a five-game win streak.",
-    "source": "https://www.raiders.com/news/game-preview-fernando-mendoza-raiders-face-another-stiff-test-against-potent-broncos-defense",
-    "published": "2026-11-18",
-    "tag": "Storyline"
-   },
-   "PIT@PHI": {
-    "text": "Joe Milton starts for an Eagles team on a seven-game losing streak. Aaron Rodgers and the Steelers roll into the Linc as road favorites.",
-    "source": "https://clutchpoints.com/nfl/nfl-stories/steelers-vs-eagles-bold-predictions-for-nfl-week-11",
-    "published": "2026-11-17",
-    "tag": "Injury"
-   },
-   "MIN@SF": {
-    "text": "Minnesota allows a league-low 14 points a game. San Francisco scores TDs on 82.8% of red-zone trips. Something has to give in Mexico City.",
-    "source": "https://www.lanacion.com.ar/usa/vikings-49ers-matchup-in-mexico-features-the-best-defense-vs-the-best-offense-nid19112026/",
-    "published": "2026-11-19",
-    "tag": "Storyline"
-   },
-   "CIN@WAS": {
-    "text": "Vegas pushed MVP favorite Joe Burrow and the Bengals from 3.5-point favorites to 6.5, and the total climbed too. Washington, you've been warned.",
-    "source": "https://www.si.com/betting/bengals-vs-commanders-odds-for-nfl-week-11-total-rising-ahead-of-monday-night-football",
-    "published": "2026-11-19",
-    "tag": "Trend"
-   }
-  },
   "12": {
    "GB@LA": {
     "text": "Puka Nacua is out for the season, yet Blake Corum has scored in six straight games and the Rams ride a four-game win streak.",
@@ -263,7 +183,99 @@
     "published": "2026-12-02",
     "tag": "Cold"
    }
+  },
+  "14": {
+   "MIN@NE": {
+    "text": "Drake Maye is out, so Tommy DeVito starts again for New England. All he's done since taking over is win two straight.",
+    "source": "https://www.si.com/betting/vikings-vs-patriots-prediction-odds-spread-injuries-trends-for-nfl-week-14-2026",
+    "published": "2026-12-07",
+    "tag": "Injury"
+   },
+   "ATL@CLE": {
+    "text": "Michael Penix Jr. is out, so Andy Dalton starts for a 3-9 Falcons team dragging a five-game losing streak into Cleveland.",
+    "source": "https://www.atlantanewsfirst.com/2026/12/07/falcons-qb-michael-penix-jr-miss-upcoming-game-vs-browns-with-shoulder-injury/",
+    "published": "2026-12-07",
+    "tag": "Injury"
+   },
+   "CHI@MIA": {
+    "text": "The 10-2 Bears have won seven straight. The 1-11 Dolphins just lost 41-10 in Denver. That 16.5-point spread is not a typo.",
+    "source": "https://chicago.suntimes.com/nfl/2026/12/06/bears-next-opponent-dolphins-fall-to-broncos-41-10",
+    "published": "2026-12-06",
+    "tag": "Storyline"
+   },
+   "DEN@NYJ": {
+    "text": "Denver has beaten 12 straight teams with losing records. The Jets are 1-15 in their last 16 against winning teams. Awkward.",
+    "source": "https://www.foxsports.com/nfl/week-14-denver-broncos-vs-new-york-jets-dec-13-2026-game-boxscore-11315?tab=matchupv2",
+    "published": "2026-12-09",
+    "tag": "Trend"
+   },
+   "HOU@WAS": {
+    "text": "Jayden Daniels hurt his ankle, but his MRI came back clean and the plan is to practice. Washington still opened as a home underdog.",
+    "source": "https://www.si.com/betting/jayden-daniels-injury-update-impacts-texans-vs-commanders-opening-odds-for-nfl-week-14",
+    "published": "2026-12-07",
+    "tag": "Injury"
+   },
+   "IND@PHI": {
+    "text": "Joe Milton's 4-8 Eagles have played two straight games that ended 39-38. Defense appears to be optional in Philly lately.",
+    "source": "https://www.espn.com/nfl/game/_/gameId/401873114/colts-eagles",
+    "published": "2026-12-08",
+    "tag": "Storyline"
+   },
+   "KC@CIN": {
+    "text": "Tee Higgins has missed two straight with a hamstring injury, and Cincy ranks 30th in EPA per rush. KC's defense is quietly No. 2.",
+    "source": "https://www.si.com/betting/chiefs-vs-bengals-opening-odds-for-nfl-week-14-patrick-mahomes-and-co-set-as-slight-favorite-on-road",
+    "published": "2026-12-07",
+    "tag": "Injury"
+   },
+   "NO@CAR": {
+    "text": "Spencer Rattler is now 1-14 as the Saints' starter, and the 3-9 Saints have lost four straight. Next up: the NFC South leaders.",
+    "source": "https://www.wafb.com/2026/12/06/packers-extend-saints-losing-streak-four-games-33-20/",
+    "published": "2026-12-06",
+    "tag": "Cold"
+   },
+   "TB@BAL": {
+    "text": "Bucky Irving has topped 100 scrimmage yards in six straight games. The Ravens lost seven straight before their bye. Pick your poison.",
+    "source": "https://www.buccaneers.com/news/next-game-tampa-bay-buccaneers-vs-baltimore-ravens-nfl-season-week-14-2026",
+    "published": "2026-12-06",
+    "tag": "Hot"
+   },
+   "TEN@DET": {
+    "text": "Cam Ward hit Carnell Tate for an 83-yard TD on the first play as the 2-10 Titans finally won at home. Detroit's a tougher room.",
+    "source": "https://www.wsmv.com/2026/12/06/titans-beat-commanders-27-20/",
+    "published": "2026-12-06",
+    "tag": "Hot"
+   },
+   "LAC@LV": {
+    "text": "The Chargers are 1-11 straight up and 1-10-1 against the spread. Even as underdogs they're 1-6-1. Rough year in Bolt town.",
+    "source": "https://walterfootball.com/nflteamhub2026-week14-chargers-at-raiders.php",
+    "published": "2026-12-09",
+    "tag": "Trend"
+   },
+   "LA@SF": {
+    "text": "With Davante Adams and Puka Nacua both on IR, the Rams are underdogs for just the second time all season. Purdy's the MVP favorite now.",
+    "source": "https://www.si.com/betting/rams-vs-49ers-opening-odds-for-nfl-week-14-san-francisco-favored-in-crucial-nfc-west-showdown",
+    "published": "2026-12-07",
+    "tag": "Injury"
+   },
+   "NYG@SEA": {
+    "text": "The Giants are 8-4 against the spread and 8-4 to the over. Seattle games have gone under 8 of 12 times. Something's gotta give.",
+    "source": "https://www.teamrankings.com/nfl/matchup/giants-seahawks-week-14-2026/over-under-analysis",
+    "published": "2026-12-09",
+    "tag": "Trend"
+   },
+   "BUF@GB": {
+    "text": "Josh Allen has been picked off in six straight games, and Green Bay ranks No. 2 in interceptions. Butterfingers meets ball hawks.",
+    "source": "https://www.si.com/betting/bills-vs-packers-opening-odds-for-sunday-night-football-in-week-14-green-bay-undervalued-at-home-2026",
+    "published": "2026-12-07",
+    "tag": "Cold"
+   },
+   "PIT@JAX": {
+    "text": "Jacksonville is a perfect 4-0 against the spread at home, but Mason Rudolph's Steelers just held Denver to 5 and Houston to 10.",
+    "source": "https://www.si.com/betting/steelers-vs-jaguars-opening-odds-for-monday-night-football-in-week-14-jacksonville-heavily-favored-at-home",
+    "published": "2026-12-07",
+    "tag": "Trend"
+   }
   }
  },
- "updatedAt": "2026-12-06T15:12:32+00:00"
+ "updatedAt": "2026-12-09T15:19:10+00:00"
 }
