@@ -1,103 +1,5 @@
 {
  "weeks": {
-  "12": {
-   "GB@LA": {
-    "text": "Puka Nacua is out for the season, yet Blake Corum has scored in six straight games and the Rams ride a four-game win streak.",
-    "source": "https://www.si.com/betting/packers-vs-rams-prediction-odds-spread-injuries-trends-for-nfl-week-12-2026",
-    "published": "2026-11-23",
-    "tag": "Hot"
-   },
-   "CHI@DET": {
-    "text": "Detroit plays without Aidan Hutchinson and Jack Campbell (both on IR), and the Lions are 38-46-2 all-time on Thanksgiving. Pass the gravy.",
-    "source": "https://www.si.com/betting/bears-vs-lions-prediction-odds-spread-injuries-trends-for-thanksgiving-day-in-nfl-week-12-2026",
-    "published": "2026-11-23",
-    "tag": "Injury"
-   },
-   "PHI@DAL": {
-    "text": "Jalen Hurts is on IR, so Joe Milton starts for an Eagles team that's 2-8 against the spread. Dak has nine TDs in two weeks.",
-    "source": "https://www.si.com/betting/eagles-vs-cowboys-prediction-odds-spread-injuries-trends-for-thanksgiving-day-in-nfl-week-12-2026",
-    "published": "2026-11-23",
-    "tag": "Injury"
-   },
-   "KC@BUF": {
-    "text": "Mahomes and Allen are 5-5 head-to-head, and Patrick Mahomes is 13-4-1 against the spread as an underdog. Turkey-night tiebreaker.",
-    "source": "https://www.si.com/betting/chiefs-vs-bills-prediction-odds-spread-injuries-trends-for-thanksgiving-night-in-nfl-week-12-2026",
-    "published": "2026-11-23",
-    "tag": "Trend"
-   },
-   "DEN@PIT": {
-    "text": "The Broncos have won 16 straight one-possession games. Steelers, maybe try a different kind of game.",
-    "source": "https://www.si.com/betting/broncos-vs-steelers-opening-odds-for-black-friday-game-in-nfl-week-12-denver-favored-on-the-road",
-    "published": "2026-11-23",
-    "tag": "Storyline"
-   },
-   "ATL@MIN": {
-    "text": "Kirk Cousins gets his Vikings reunion against the Falcons. Minnesota hasn't won at home since Oct. 25, so no pressure, Kirk.",
-    "source": "https://www.vikings.com/news/atlanta-falcons-game-preview-nfl-week-12-2026",
-    "published": "2026-11-27",
-    "tag": "Storyline"
-   },
-   "BAL@HOU": {
-    "text": "The Ravens have lost six straight. C.J. Stroud is averaging 3.2 TD passes over his last five games; Jacoby Brissett, 0.4.",
-    "source": "https://www.foxsports.com/nfl/week-12-baltimore-ravens-vs-houston-texans-nov-29-2026-game-boxscore-11289",
-    "published": "2026-11-29",
-    "tag": "Cold"
-   },
-   "NO@CIN": {
-    "text": "The Saints are 9-0 against the spread in their last nine road games. Joe Burrow has 29 TD passes. Something has to give.",
-    "source": "https://www.foxsports.com/nfl/week-12-new-orleans-saints-vs-cincinnati-bengals-nov-29-2026-game-boxscore-11290",
-    "published": "2026-11-29",
-    "tag": "Trend"
-   },
-   "NYG@IND": {
-    "text": "The Colts have lost 10 straight against teams with winning records. The 6-3-1 Giants qualify. Anthony Richardson, you're up.",
-    "source": "https://www.foxsports.com/nfl/week-12-new-york-giants-vs-indianapolis-colts-nov-29-2026-game-boxscore-11287",
-    "published": "2026-11-29",
-    "tag": "Cold"
-   },
-   "NYJ@MIA": {
-    "text": "The Dolphins are 1-10 over their last 11 games, and it's Geno Smith's Jets laying the points in Miami. Rough waters.",
-    "source": "https://www.foxsports.com/nfl/week-12-new-york-jets-vs-miami-dolphins-nov-29-2026-game-boxscore-11291",
-    "published": "2026-11-29",
-    "tag": "Cold"
-   },
-   "TEN@JAX": {
-    "text": "The Titans have lost 16 straight against teams with winning records. The Jaguars would love to make it 17.",
-    "source": "https://www.foxsports.com/nfl/week-12-tennessee-titans-vs-jacksonville-jaguars-nov-29-2026-game-boxscore-11292",
-    "published": "2026-11-29",
-    "tag": "Cold"
-   },
-   "NE@LAC": {
-    "text": "No Drake Maye, no Justin Herbert, no A.J. Brown. DJ Uiagalelei starts for a Chargers team that's 1-12 over its last 13.",
-    "source": "https://www.foxsports.com/nfl/week-12-new-england-patriots-vs-los-angeles-chargers-nov-29-2026-game-boxscore-11295",
-    "published": "2026-11-29",
-    "tag": "Injury"
-   },
-   "SEA@SF": {
-    "text": "Brock Purdy is out, so Mac Jones starts for the 9-1 Niners, who are somehow home underdogs to Sam Darnold's Seahawks.",
-    "source": "https://www.foxsports.com/nfl/week-12-seattle-seahawks-vs-san-francisco-49ers-nov-29-2026-game-boxscore-11293",
-    "published": "2026-11-29",
-    "tag": "Injury"
-   },
-   "WAS@ARI": {
-    "text": "Arizona has lost 11 straight home games and Carson Beck is out. At least Trey McBride has 7+ catches in 11 of his last 12.",
-    "source": "https://www.foxsports.com/nfl/week-12-washington-commanders-vs-arizona-cardinals-nov-29-2026-game-boxscore-11294",
-    "published": "2026-11-29",
-    "tag": "Cold"
-   },
-   "LV@CLE": {
-    "text": "The Raiders have lost 19 straight to winning teams, but the over hit in 8 of their last 9 as underdogs. Points, at least.",
-    "source": "https://www.foxsports.com/nfl/week-12-las-vegas-raiders-vs-cleveland-browns-nov-29-2026-game-boxscore-11286",
-    "published": "2026-11-29",
-    "tag": "Cold"
-   },
-   "CAR@TB": {
-    "text": "The over has failed in each of Carolina's last eight road games. The first-place Panthers like their road trips ugly.",
-    "source": "https://www.foxsports.com/nfl/week-12-carolina-panthers-vs-tampa-bay-buccaneers-nov-30-2026-game-boxscore-11296",
-    "published": "2026-11-29",
-    "tag": "Trend"
-   }
-  },
   "13": {
    "KC@LA": {
     "text": "The Rams have won five straight with Puka Nacua and Davante Adams both on IR. Blake Corum is averaging 5.4 yards a carry. Rude.",
@@ -275,7 +177,105 @@
     "published": "2026-12-10",
     "tag": "Storyline"
    }
+  },
+  "15": {
+   "SF@LAC": {
+    "text": "The Chargers are 0-6 against the spread at home, and the 12-1 49ers roll into SoFi on Thursday night.",
+    "source": "https://www.si.com/betting/49ers-vs-chargers-prediction-odds-spread-injuries-trends-for-nfl-week-15-2026",
+    "published": "2026-12-14",
+    "tag": "Trend"
+   },
+   "SEA@PHI": {
+    "text": "Jaxon Smith-Njigba leads the NFL with 1,548 receiving yards, 207 more than anyone else. Good luck, Eagles secondary.",
+    "source": "https://www.si.com/betting/seahawks-vs-eagles-prediction-odds-spread-injuries-trends-for-nfl-week-15-01m9twep0r9t",
+    "published": "2026-12-14",
+    "tag": "Hot"
+   },
+   "CHI@BUF": {
+    "text": "Two 11-2 teams meet in a possible Super Bowl preview, and the Bills can clinch the AFC East with a win.",
+    "source": "https://www.si.com/betting/bears-vs-bills-prediction-odds-spread-injuries-trends-for-nfl-week-15-01m9ty2axyp0",
+    "published": "2026-12-14",
+    "tag": "Storyline"
+   },
+   "ATL@WAS": {
+    "text": "The Falcons have lost six straight to fall to 3-10. The Commanders would love to make it seven.",
+    "source": "https://www.atlantanewsfirst.com/2026/12/13/falcons-falls-browns-sixth-straight-loss/",
+    "published": "2026-12-13",
+    "tag": "Cold"
+   },
+   "BAL@PIT": {
+    "text": "Jacoby Brissett starts for Baltimore with Lamar Jackson on IR after thumb surgery. Pittsburgh's defense is licking its chops.",
+    "source": "https://dknetwork.draftkings.com/2026/12/15/nfl-injury-report-week-15/",
+    "published": "2026-12-15",
+    "tag": "Injury"
+   },
+   "CIN@CAR": {
+    "text": "Joe Burrow leads the NFL with 3,759 passing yards and 30 TDs. Carolina, consider yourself warned.",
+    "source": "https://clutchpoints.com/nfl/nfl-stories/bengals-panthers-bold-predictions-nfl-week-15-2026",
+    "published": "2026-12-15",
+    "tag": "Hot"
+   },
+   "CLE@NYG": {
+    "text": "J.J. McCarthy started 10-of-11 against Seattle, then went 3 of 14. The Giants need the early version against Cleveland.",
+    "source": "https://sports.yahoo.com/nfl/articles/ny-giants-news-giants-considering-110000293.html",
+    "published": "2026-12-15",
+    "tag": "Cold"
+   },
+   "IND@TEN": {
+    "text": "The 2-11 Titans are favored over a Colts team that just blanked the Eagles 27-0 in Philly. Bold, Vegas.",
+    "source": "https://www.predictem.com/nfl/colts-vs-titans-prediction-nfl-week-15-odds-best-bet-for-sunday/",
+    "published": "2026-12-16",
+    "tag": "Storyline"
+   },
+   "JAX@HOU": {
+    "text": "Trevor Lawrence is in concussion protocol and a long shot for Sunday, so Quinn Ewers may make his first 2026 start in Houston.",
+    "source": "https://www.si.com/betting/trevor-lawrence-injury-update-causes-massive-change-to-jaguars-vs-texans-odds-in-nfl-week-15-2026",
+    "published": "2026-12-15",
+    "tag": "Injury"
+   },
+   "MIA@GB": {
+    "text": "The Dolphins bring a seven-game losing streak to Green Bay, and Kyle McCord is 0-5 as a starter. No wonder the line is 13.5.",
+    "source": "https://sports.yahoo.com/nfl/articles/packers-vs-dolphins-5-things-144626728.html",
+    "published": "2026-12-16",
+    "tag": "Cold"
+   },
+   "NO@TB": {
+    "text": "The Saints are 2-8 ATS in their last 10 games, but 6-4 ATS in their last 10 against Tampa. Somebody explain that.",
+    "source": "https://www.si.com/betting/saints-vs-buccaneers-prediction-odds-spread-injuries-trends-for-nfl-week-15-2026",
+    "published": "2026-12-15",
+    "tag": "Trend"
+   },
+   "NYJ@ARI": {
+    "text": "Geno Smith hasn't thrown an interception in five straight games. Arizona's defense gets the next crack at ending that streak.",
+    "source": "https://www.si.com/betting/jets-vs-cardinals-prediction-odds-spread-injuries-trends-for-nfl-week-15-2026",
+    "published": "2026-12-15",
+    "tag": "Hot"
+   },
+   "DAL@LA": {
+    "text": "The Rams scored 22 points in their last two games combined. Good news, Rams: the Cowboys' defense is next on the menu.",
+    "source": "https://www.si.com/betting/cowboys-vs-rams-opening-odds-for-nfl-week-15-los-angeles-favored-at-home-2026",
+    "published": "2026-12-14",
+    "tag": "Cold"
+   },
+   "DEN@LV": {
+    "text": "The Broncos have won an NFL-record 17 straight one-score games, yet they're laying 6.5 in Vegas. Living dangerously is the brand.",
+    "source": "https://sports.yahoo.com/nfl/articles/broncos-truths-lie-week-15-180000662.html",
+    "published": "2026-12-15",
+    "tag": "Trend"
+   },
+   "DET@MIN": {
+    "text": "Jahmyr Gibbs (ankle) is trending toward a return. Last time he saw the Vikings, he ran for 153 yards.",
+    "source": "https://www.si.com/betting/jahmyr-gibbs-injury-news-doesn-t-change-lions-vs-vikings-odds-for-sunday-night-football-in-week-15-2026",
+    "published": "2026-12-15",
+    "tag": "Injury"
+   },
+   "NE@KC": {
+    "text": "Tommy DeVito (ribs) missed Tuesday's practice, so Behren Morton could throw his first NFL regular-season pass at Arrowhead. No pressure.",
+    "source": "https://www.nbcsports.com/fantasy/football/player-news/2026-12-15/no-practice-for-devito-ribs-tuesday",
+    "published": "2026-12-15",
+    "tag": "Injury"
+   }
   }
  },
- "updatedAt": "2026-12-13T15:17:26+00:00"
+ "updatedAt": "2026-12-16T15:13:52+00:00"
 }
