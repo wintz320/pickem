@@ -1,91 +1,5 @@
 {
  "weeks": {
-  "13": {
-   "KC@LA": {
-    "text": "The Rams have won five straight with Puka Nacua and Davante Adams both on IR. Blake Corum is averaging 5.4 yards a carry. Rude.",
-    "source": "https://www.si.com/betting/chiefs-vs-rams-prediction-odds-spread-injuries-trends-for-nfl-week-13-2026",
-    "published": "2026-11-30",
-    "tag": "Hot"
-   },
-   "CIN@CLE": {
-    "text": "Cincinnati has won six of seven, every one by seven or more and two by exactly seven. Fitting, with the Bengals laying a touchdown.",
-    "source": "https://www.si.com/betting/bengals-vs-browns-prediction-odds-spread-injuries-trends-for-nfl-week-13-01m8qwnd9cnw",
-    "published": "2026-12-01",
-    "tag": "Hot"
-   },
-   "DET@ATL": {
-    "text": "Atlanta has lost four straight, all by 14 or more, and is 3-8 against the spread. Jahmyr Gibbs has 16 rushing TDs. Gulp.",
-    "source": "https://www.si.com/betting/lions-vs-falcons-prediction-odds-spread-injuries-trends-for-nfl-week-13-01m8qwt3g7nj",
-    "published": "2026-12-01",
-    "tag": "Cold"
-   },
-   "GB@NO": {
-    "text": "Tyler Shough is out with a separated shoulder, so Spencer Rattler starts. He has thrown exactly one pass this season.",
-    "source": "https://fox11online.com/sports/packers-and-nfl/saints-to-start-rattler-vs-packers-as-shough-is-out",
-    "published": "2026-12-01",
-    "tag": "Injury"
-   },
-   "JAX@CHI": {
-    "text": "The over is 5-1 in the Jaguars' last six games and 5-1 in the Bears' last six. Defense is apparently optional in this one.",
-    "source": "https://www.si.com/betting/jaguars-vs-bears-prediction-odds-spread-injuries-trends-for-nfl-week-13-2026",
-    "published": "2026-12-01",
-    "tag": "Trend"
-   },
-   "LAC@TB": {
-    "text": "The Chargers are 1-10, and 1-10 against the spread too. The Bucs are 1-5 at home, so somebody's misery has to end.",
-    "source": "https://www.si.com/betting/chargers-vs-buccaneers-prediction-odds-spread-injuries-trends-for-nfl-week-13-2026",
-    "published": "2026-12-01",
-    "tag": "Cold"
-   },
-   "SF@NYG": {
-    "text": "Brock Purdy is back from his ankle sprain and starting. \"He's good to go,\" says Kyle Shanahan. Not great news for the Giants.",
-    "source": "https://www.tsn.ca/nfl/article/49ers-qb-purdy-ankle-good-to-go-vs-giants-n1-50686648/",
-    "published": "2026-12-04",
-    "tag": "Injury"
-   },
-   "WAS@TEN": {
-    "text": "The over is 6-0 in the Titans' last six games, and their defense ranks 31st in opponent EPA. Bring a calculator.",
-    "source": "https://www.si.com/betting/commanders-vs-titans-prediction-odds-spread-injuries-trends-for-nfl-week-13-2026",
-    "published": "2026-12-01",
-    "tag": "Trend"
-   },
-   "MIA@DEN": {
-    "text": "Miami is 1-10 with five straight losses. Then again, Denver hasn't won a single game by more than 14 points this season.",
-    "source": "https://www.si.com/betting/dolphins-vs-broncos-prediction-odds-spread-injuries-trends-for-nfl-week-13-01m8sc6xtaw9",
-    "published": "2026-12-01",
-    "tag": "Cold"
-   },
-   "PHI@ARI": {
-    "text": "Carson Beck is out with back spasms, so Kedon Slovis makes his first career start. Arizona's QB room has a revolving door.",
-    "source": "https://www.tsn.ca/nfl/article/cardinals-qb-slovis-to-make-first-career-start-with-beck-ruled-out-n1-50685826/",
-    "published": "2026-12-04",
-    "tag": "Injury"
-   },
-   "BUF@NE": {
-    "text": "Drake Maye is out, so Tommy DeVito starts at Gillette. The 10-1 Bills' only loss this season came against New England.",
-    "source": "https://www.patriots.com/news/injury-report-analysis-patriots-rule-out-three-christian-elliss-romeo-doubs-among-six-questionable-for-week-13-vs-bills",
-    "published": "2026-12-04",
-    "tag": "Injury"
-   },
-   "CAR@MIN": {
-    "text": "The under is 9-1 in the Vikings' last 10 games. Kirk Cousins has three TDs and three picks since arriving. Riveting stuff.",
-    "source": "https://www.si.com/betting/panthers-vs-vikings-prediction-odds-spread-injuries-trends-for-nfl-week-13-2026",
-    "published": "2026-12-01",
-    "tag": "Trend"
-   },
-   "HOU@PIT": {
-    "text": "The over is 5-1 in Houston's last six; the under is 4-1 in Pittsburgh's last five. Sunday night settles the family feud.",
-    "source": "https://www.si.com/betting/texans-vs-steelers-prediction-odds-spread-injuries-trends-for-nfl-week-13-2026",
-    "published": "2026-12-02",
-    "tag": "Trend"
-   },
-   "DAL@SEA": {
-    "text": "Seattle hasn't scored more than 21 points in six straight games. Good news: Dallas brings what SI calls the worst defense in football.",
-    "source": "https://www.si.com/betting/cowboys-vs-seahawks-prediction-odds-spread-injuries-trends-for-nfl-week-13-2026",
-    "published": "2026-12-02",
-    "tag": "Cold"
-   }
-  },
   "14": {
    "MIN@NE": {
     "text": "Drake Maye is out, so Tommy DeVito starts again for New England. All he's done since taking over is win two straight.",
@@ -275,7 +189,105 @@
     "published": "2026-12-20",
     "tag": "Injury"
    }
+  },
+  "16": {
+   "HOU@PHI": {
+    "text": "Jalen Hurts is on IR and Philly is 0-3 with Tanner McKee starting. Lucky break: Houston is 3-9 against the spread as a favorite.",
+    "source": "https://www.si.com/betting/texans-vs-eagles-prediction-odds-spread-injuries-trends-for-christmas-eve-in-nfl-week-16-2026",
+    "published": "2026-12-21",
+    "tag": "Injury"
+   },
+   "GB@CHI": {
+    "text": "Caleb Williams threw for 391 yards against Buffalo and still lost. Green Bay hung 31 on this Bears defense last time. Merry Christmas, secondary.",
+    "source": "https://www.si.com/betting/packers-vs-bears-prediction-odds-spread-injuries-trends-for-christmas-day-in-nfl-week-16-2026",
+    "published": "2026-12-21",
+    "tag": "Storyline"
+   },
+   "BUF@DEN": {
+    "text": "Denver has won an NFL-record 18 straight one-score games and is 6-0 against the spread at home. Bills fans, pack the antacids.",
+    "source": "https://www.si.com/betting/bills-vs-broncos-prediction-odds-spread-injuries-trends-for-christmas-day-in-nfl-week-16-2026",
+    "published": "2026-12-21",
+    "tag": "Trend"
+   },
+   "LA@SEA": {
+    "text": "Jaxon Smith-Njigba has 1,613 receiving yards and ten 100-yard games. Rams defensive backs, your Christmas plans just got busy.",
+    "source": "https://www.si.com/betting/rams-vs-seahawks-prediction-odds-spread-injuries-trends-for-christmas-day-in-nfl-week-16-2026",
+    "published": "2026-12-21",
+    "tag": "Hot"
+   },
+   "CIN@IND": {
+    "text": "The Bengals just lost 45-20 to Carolina as favorites. Good news for them: the Colts rank dead last in net yards per play.",
+    "source": "https://www.si.com/betting/bengals-vs-colts-prediction-odds-spread-injuries-trends-for-nfl-week-16-2026",
+    "published": "2026-12-21",
+    "tag": "Cold"
+   },
+   "WAS@MIN": {
+    "text": "Kirk Cousins has thrown eight picks in six games since Minnesota traded for him. Commanders DBs, Santa comes a day late this year.",
+    "source": "https://www.si.com/betting/commanders-vs-vikings-prediction-odds-spread-injuries-trends-for-nfl-week-16-2026",
+    "published": "2026-12-21",
+    "tag": "Cold"
+   },
+   "ARI@NO": {
+    "text": "Kedon Slovis hurt his abdomen, so third-round rookie Carson Beck is expected to start for Arizona. Welcome to the Superdome, kid.",
+    "source": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/report-carson-beck-is-expected-to-start-for-cardinals-vs-saints-in-week-16",
+    "published": "2026-12-21",
+    "tag": "Injury"
+   },
+   "CAR@PIT": {
+    "text": "Pittsburgh turns just 35.9% of red-zone trips into touchdowns. Carolina does it 71.4% of the time. Steelers kicker, stay loose.",
+    "source": "https://www.teamrankings.com/nfl/matchup/panthers-steelers-week-16-2026",
+    "published": "2026-12-23",
+    "tag": "Cold"
+   },
+   "CLE@BAL": {
+    "text": "The Ravens are 0-6 against the spread at home, and Vegas still has them laying a field goal to a 9-5 ATS Browns team.",
+    "source": "https://www.teamrankings.com/nfl/matchup/browns-ravens-week-16-2026/ats-analysis",
+    "published": "2026-12-23",
+    "tag": "Trend"
+   },
+   "LAC@MIA": {
+    "text": "The 2-12 Chargers are road favorites over the 1-13 Dolphins, who have lost five straight. Somebody has to win this one. Probably.",
+    "source": "https://www.legz.com.au/nfl/matches/2026/week-16/777/miami-dolphins-v-los-angeles-chargers",
+    "published": "2026-12-23",
+    "tag": "Storyline"
+   },
+   "NE@NYJ": {
+    "text": "Drake Maye is out, so it's Tommy DeVito for New England. Both teams have covered four straight, so somebody's streak dies Sunday.",
+    "source": "https://www.si.com/betting/patriots-vs-jets-prediction-odds-spread-injuries-trends-for-nfl-week-16-2026",
+    "published": "2026-12-22",
+    "tag": "Injury"
+   },
+   "TB@ATL": {
+    "text": "Michael Penix Jr. is on IR and Bijan Robinson is questionable. Atlanta is 2-8 against the spread in its last 10. Rough December.",
+    "source": "https://www.si.com/betting/buccaneers-vs-falcons-prediction-odds-spread-injuries-trends-for-nfl-week-16-2026",
+    "published": "2026-12-22",
+    "tag": "Injury"
+   },
+   "TEN@LV": {
+    "text": "The over is 8-1 in Tennessee's last nine and 8-2 in Las Vegas's last 10. Both defenses seem to have left for the holidays.",
+    "source": "https://www.predictem.com/nfl/titans-at-raiders-nfl-week-16-preview-odds-and-trends/",
+    "published": "2026-12-23",
+    "tag": "Trend"
+   },
+   "SF@KC": {
+    "text": "The 49ers are 13-1 and have won five straight. Kansas City beat them in two Super Bowls, which surely nobody in San Francisco remembers.",
+    "source": "https://www.legz.com.au/nfl/matches/2026/week-16/782/kansas-city-chiefs-v-san-francisco-49ers",
+    "published": "2026-12-23",
+    "tag": "Storyline"
+   },
+   "JAX@DAL": {
+    "text": "Trevor Lawrence is questionable. Dallas is eliminated and 2-8 against the spread in its last 10, so at least the pressure is off.",
+    "source": "https://www.si.com/betting/jaguars-vs-cowboys-prediction-odds-spread-injuries-trends-for-sunday-night-football-in-nfl-week-16-2026",
+    "published": "2026-12-23",
+    "tag": "Injury"
+   },
+   "NYG@DET": {
+    "text": "Jaxson Dart is on IR, so J.J. McCarthy starts for the Giants. Jahmyr Gibbs has scored in seven straight games. Good luck with that.",
+    "source": "https://statz.ai/nfl/news/giants-vs-lions-prediction-picks-odds-december-28-2026",
+    "published": "2026-12-22",
+    "tag": "Injury"
+   }
   }
  },
- "updatedAt": "2026-12-20T15:12:41+00:00"
+ "updatedAt": "2026-12-23T15:14:10+00:00"
 }
