@@ -228,66 +228,66 @@
     "tag": "Trend"
    },
    "ARI@NO": {
-    "text": "Rookie Carson Beck makes his second NFL start against Spencer Rattler. Both teams are 4-10, so call it the Bragging Rights Bowl.",
+    "text": "Tyler Shough is out, so Spencer Rattler starts again, against an Arizona defense giving up a league-worst 30.2 points a game.",
     "source": "https://www.foxsports.com/articles/nfl/saints-qb-rattler-looks-to-continue-his-recent-ascent-vs-the-cardinals-and-rookie-beck",
     "published": "2026-12-24",
-    "tag": "Storyline"
+    "tag": "Injury"
    },
    "CAR@PIT": {
-    "text": "Mason Rudolph is out, so rookie Will Howard makes his first start. Welcome gift: a Panthers offense that just scored 97 points in two weeks.",
-    "source": "https://www.foxsports.com/articles/nfl/steelers-turn-to-rookie-qb-will-howard-as-the-surging-panthers-visit-pittsburgh",
-    "published": "2026-12-24",
+    "text": "Mason Rudolph is out with a hamstring injury, so Will Howard starts. Pittsburgh's third starting QB in six games. Steady as she goes.",
+    "source": "https://www.thefantasyfootballers.com/news/654829/mason-rudolph-likely-done-for-regular-season/",
+    "published": "2026-12-23",
     "tag": "Injury"
    },
    "CLE@BAL": {
-    "text": "Lamar Jackson is out, and one more loss gives Baltimore its longest winless streak ever. The Browns would love to help with that.",
-    "source": "https://www.foxsports.com/articles/nfl/roles-are-reversed-as-the-playoffchasing-browns-try-to-complete-a-sweep-of-the-eliminated-ravens",
-    "published": "2026-12-24",
-    "tag": "Injury"
-   },
-   "LAC@MIA": {
-    "text": "The 2-12 Chargers are also 2-12 against the spread, and Vegas still has them favored on the road over the 1-13 Dolphins. Bold.",
-    "source": "https://www.si.com/betting/chargers-vs-dolphins-prediction-odds-spread-injuries-trends-for-nfl-week-16-2026",
+    "text": "The 4-9-1 Ravens are laying points to the 8-6 Browns. Either Vegas knows something, or Vegas forgot to check the standings.",
+    "source": "https://www.si.com/betting/browns-vs-ravens-prediction-odds-spread-injuries-trends-for-nfl-week-16-2026",
     "published": "2026-12-22",
     "tag": "Trend"
    },
+   "LAC@MIA": {
+    "text": "The 2-12 Chargers visit the 1-13 Dolphins, who've lost eight straight. Somebody has to win this one. Probably.",
+    "source": "https://pickdawgz.com/nfl-picks/chargers-vs-dolphins-prediction-12-27-2026-todays-nfl-picks/",
+    "published": "2026-12-25",
+    "tag": "Storyline"
+   },
    "NE@NYJ": {
-    "text": "Tommy DeVito starts a fifth straight game for New England. Jets rookie David Bailey leads the NFL with six forced fumbles. Hold on tight, Tommy.",
+    "text": "Drake Maye is out, so Tommy DeVito starts again. He's been sacked 19 times in five games, and Jets rookie David Bailey has 13 sacks.",
     "source": "https://www.nbcsportsboston.com/nfl/new-england-patriots/jets-week-16-preview-prediction-tommy-devito/821712/",
     "published": "2026-12-24",
     "tag": "Injury"
    },
    "TB@ATL": {
-    "text": "Daniel Jones, cut by the Colts in November, becomes Atlanta's fourth starting QB. Andy Dalton won last week and got benched anyway.",
-    "source": "https://www.vavel.com/en-us/nfl/2026/12/22/1284964-falcons-name-daniel-jones-fourth-different-starting-qb-for-week-16-vs-bucs.html",
-    "published": "2026-12-22",
+    "text": "Daniel Jones becomes Atlanta's fourth starting QB this season, right after Andy Dalton won his start. Musical chairs, Falcons edition.",
+    "source": "https://www.atlantanewsfirst.com/2026/12/25/falcons-turn-qb-daniel-jones-with-an-eye-2027/",
+    "published": "2026-12-24",
     "tag": "Injury"
    },
    "TEN@LV": {
-    "text": "Two No. 1 picks, Cam Ward and Fernando Mendoza, versus defenses ranked 30th and 31st in yards per play allowed. Bring a calculator.",
+    "text": "The over is 8-1 in the Titans' last nine and 8-2 in the Raiders' last 10. Defense is apparently optional in this one.",
     "source": "https://www.si.com/betting/titans-vs-raiders-prediction-odds-spread-injuries-trends-for-nfl-week-16-2026",
     "published": "2026-12-22",
-    "tag": "Storyline"
+    "tag": "Trend"
    },
    "SF@KC": {
-    "text": "The 13-1 49ers are 8-2 against the spread lately, but Kansas City is 7-1 ATS in the last eight meetings. Somebody's streak is toast.",
+    "text": "The 13-1 49ers are 8-2 against the spread in their last 10. The Chiefs are 1-3 in their last four. Arrowhead, you okay?",
     "source": "https://www.si.com/betting/49ers-vs-chiefs-prediction-odds-spread-injuries-trends-for-nfl-week-16-2026",
     "published": "2026-12-22",
     "tag": "Trend"
    },
    "JAX@DAL": {
-    "text": "Trevor Lawrence cleared concussion protocol and starts for the 10-4 AFC South champs. Cowboys defense, holiday break is over.",
-    "source": "https://www.espn.co.uk/nfl/story/_/id/50874761/jaguars-trevor-lawrence-clears-concussion-protocol-start",
-    "published": "2026-12-24",
+    "text": "Trevor Lawrence is trending toward starting after missing Week 15, and Dallas ranks last in the NFL against the run. Good luck, Cowboys.",
+    "source": "https://clutchpoints.com/betting/jaguars-vs-cowboys-prediction-odds-pick-for-week-16-sunday-night-football",
+    "published": "2026-12-23",
     "tag": "Injury"
    },
    "NYG@DET": {
-    "text": "Jahmyr Gibbs leads the NFL with 1,470 rushing yards and a franchise-record 19 rushing TDs. Giants tacklers, stretch those hamstrings.",
-    "source": "https://www.amny.com/sports/giants-lions-w16-pre-12-22-26/",
-    "published": "2026-12-22",
+    "text": "Jahmyr Gibbs leads the NFL with 2,031 scrimmage yards, and Detroit leads it with 52 sacks. Welcome to Motown, J.J. McCarthy.",
+    "source": "https://abc7ny.com/post/lions-giants-meet-monday-night-motown-both-hoping-take-step-winning-division-title/20193921/",
+    "published": "2026-12-24",
     "tag": "Hot"
    }
   }
  },
- "updatedAt": "2026-12-26T15:18:04+00:00"
+ "updatedAt": "2026-12-27T15:12:51+00:00"
 }
