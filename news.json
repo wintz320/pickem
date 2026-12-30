@@ -1,97 +1,5 @@
 {
  "weeks": {
-  "14": {
-   "MIN@NE": {
-    "text": "Drake Maye is out, so Tommy DeVito starts again for New England. All he's done since taking over is win two straight.",
-    "source": "https://www.si.com/betting/vikings-vs-patriots-prediction-odds-spread-injuries-trends-for-nfl-week-14-2026",
-    "published": "2026-12-07",
-    "tag": "Injury"
-   },
-   "ATL@CLE": {
-    "text": "Michael Penix Jr. is out, so Andy Dalton runs the Falcons, who are 0-5 against the spread in their last five. Bold times in Atlanta.",
-    "source": "https://www.si.com/betting/falcons-vs-browns-prediction-odds-spread-injuries-trends-for-nfl-week-14-2026",
-    "published": "2026-12-08",
-    "tag": "Injury"
-   },
-   "CHI@MIA": {
-    "text": "The Bears have won seven straight. The Dolphins have lost six straight and failed to cover three in a row. Spot the difference.",
-    "source": "https://www.si.com/betting/bears-vs-dolphins-score-prediction-for-nfl-week-14-can-chicago-cover-massive-spread-01m9bs6tcs8w",
-    "published": "2026-12-11",
-    "tag": "Storyline"
-   },
-   "DEN@NYJ": {
-    "text": "Denver is an NFL-best 9-3 against the spread and 7-1 when favored. The Jets would love to crash that party at MetLife.",
-    "source": "https://www.si.com/betting/broncos-vs-jets-prediction-odds-spread-injuries-trends-for-nfl-week-14-2026",
-    "published": "2026-12-08",
-    "tag": "Trend"
-   },
-   "HOU@WAS": {
-    "text": "Commanders opponents score TDs on 70% of red zone trips, second-highest in the NFL. Texans, start rehearsing those end-zone dances.",
-    "source": "https://www.si.com/betting/texans-vs-commanders-prediction-odds-spread-injuries-trends-for-nfl-week-14-01m98pnmfq6g",
-    "published": "2026-12-08",
-    "tag": "Cold"
-   },
-   "IND@PHI": {
-    "text": "Jalen Hurts is still on IR, so it's Joe Milton again for an Eagles team that's 3-7 against the spread in its last 10.",
-    "source": "https://www.si.com/betting/colts-vs-eagles-prediction-odds-spread-injuries-trends-for-nfl-week-14-2026",
-    "published": "2026-12-08",
-    "tag": "Injury"
-   },
-   "KC@CIN": {
-    "text": "The Chiefs are 4-1 ATS in their last five, but the Bengals are 4-2 ATS in the last six meetings. Something's gotta give.",
-    "source": "https://www.si.com/betting/chiefs-vs-bengals-prediction-odds-spread-injuries-trends-for-nfl-week-14-01m99m9gdbqt",
-    "published": "2026-12-08",
-    "tag": "Trend"
-   },
-   "NO@CAR": {
-    "text": "With Tyler Shough out, the Saints bring a four-game skid, failing to cover in three of them. Carolina just had its own streak snapped.",
-    "source": "https://www.si.com/betting/saints-vs-panthers-score-prediction-for-nfl-week-14-can-carolina-cover-at-home-2026",
-    "published": "2026-12-11",
-    "tag": "Cold"
-   },
-   "TB@BAL": {
-    "text": "Jacoby Brissett has started three games for Baltimore and lost all three, part of a seven-game skid. Vegas still has the Ravens favored.",
-    "source": "https://www.buccaneers.com/news/2026-game-preview-buccaneers-ravens-week-14",
-    "published": "2026-12-10",
-    "tag": "Cold"
-   },
-   "TEN@DET": {
-    "text": "Cam Ward has nine TD passes and one pick in his last five games, and the Over is 8-4 in Titans games. Bring extra snacks.",
-    "source": "https://www.si.com/betting/titans-vs-lions-prediction-odds-spread-injuries-trends-for-nfl-week-14-2026",
-    "published": "2026-12-08",
-    "tag": "Hot"
-   },
-   "LAC@LV": {
-    "text": "The 1-11 Chargers are 1-9 ATS in their last 10 and just fired OC Mike McDaniel. Rock bottom has a basement.",
-    "source": "https://www.si.com/betting/chargers-vs-raiders-prediction-odds-spread-injuries-trends-for-nfl-week-14-2026",
-    "published": "2026-12-08",
-    "tag": "Trend"
-   },
-   "LA@SF": {
-    "text": "The Rams are 5-1 ATS in their last six, the 49ers 5-0 ATS in their last five. Somebody's streak is about to end.",
-    "source": "https://www.si.com/betting/rams-vs-49ers-prediction-odds-spread-injuries-trends-for-nfl-week-14-01m99p4g82e0",
-    "published": "2026-12-08",
-    "tag": "Trend"
-   },
-   "NYG@SEA": {
-    "text": "The Under is 6-1 in Seattle's last seven games. Seahawks football: bring a pillow.",
-    "source": "https://www.si.com/betting/giants-vs-seahawks-prediction-odds-spread-injuries-trends-for-nfl-week-14-2026",
-    "published": "2026-12-08",
-    "tag": "Trend"
-   },
-   "BUF@GB": {
-    "text": "Josh Allen has been picked off in six straight games, 12 on the season. Packers DBs, stretch out those hands.",
-    "source": "https://www.si.com/betting/bills-vs-packers-prediction-odds-spread-injuries-trends-for-nfl-week-14-2026",
-    "published": "2026-12-09",
-    "tag": "Cold"
-   },
-   "PIT@JAX": {
-    "text": "The Steelers are 6-0 at home and 2-4 on the road, and Monday is Mason Rudolph's first road start of the season. No pressure, Mason.",
-    "source": "https://www.yardbarker.com/nfl/articles/steelers_thriving_despite_recent_upheaval_entering_clash_with_jaguars/s1_17049_44694730",
-    "published": "2026-12-10",
-    "tag": "Storyline"
-   }
-  },
   "15": {
    "SF@LAC": {
     "text": "The Chargers are 0-6 against the spread at home, and the 12-1 49ers roll into SoFi on Thursday night.",
@@ -287,7 +195,105 @@
     "published": "2026-12-24",
     "tag": "Hot"
    }
+  },
+  "17": {
+   "BAL@CIN": {
+    "text": "The Bengals can wrap up the AFC North with a win, and the Ravens allow almost 26 points a game. No pressure, Baltimore.",
+    "source": "https://www.covers.com/nfl/ravens-vs-bengals-prediction-picks-odds-early-leans-week-17-2026",
+    "published": "2026-12-28",
+    "tag": "Storyline"
+   },
+   "WAS@JAX": {
+    "text": "Washington is 5-0 against the spread in its last five meetings with Jacksonville. The 11-4 Jaguars are laying points anyway.",
+    "source": "https://www.si.com/betting/commanders-vs-jaguars-prediction-odds-spread-injuries-trends-for-nfl-week-17-2026",
+    "published": "2026-12-28",
+    "tag": "Trend"
+   },
+   "KC@LAC": {
+    "text": "The 3-12 Chargers are 2-8 against the spread in their last 10. The 10-5 Chiefs roll into SoFi laying 7.5.",
+    "source": "https://si.com/betting/chiefs-vs-chargers-prediction-odds-spread-injuries-trends-for-nfl-week-17-2026",
+    "published": "2026-12-28",
+    "tag": "Trend"
+   },
+   "BUF@MIA": {
+    "text": "Malik Willis is out for Miami, losers of six straight with an NFL-worst 15.3 points a game. Buffalo leads the league at 29.9.",
+    "source": "https://statz.ai/nfl/games/1105/bills-at-dolphins",
+    "published": "2026-12-28",
+    "tag": "Injury"
+   },
+   "IND@CLE": {
+    "text": "The Colts are dead last in turnover differential (-17) and passing yards. Cleveland's 47 sacks rank third. Hold onto that ball, Indy.",
+    "source": "https://statz.ai/nfl/games/1102/colts-at-browns",
+    "published": "2026-12-28",
+    "tag": "Cold"
+   },
+   "LA@TB": {
+    "text": "Baker Mayfield has thrown two-plus TD passes in just 2 of his last 13 games. At least Tampa's defense leads the NFL with 21 picks.",
+    "source": "https://www.foxsports.com/nfl/week-17-los-angeles-rams-vs-tampa-bay-buccaneers-jan-03-2027-game-boxscore-11331?tab=odds",
+    "published": "2026-12-29",
+    "tag": "Cold"
+   },
+   "MIN@NYJ": {
+    "text": "Geno Smith's status is up in the air with an MCL sprain. The Jets just blanked New England 34-0, so spirits are high at MetLife.",
+    "source": "https://www.foxsports.com/nfl/week-17-minnesota-vikings-vs-new-york-jets-jan-03-2027-game-boxscore-11333",
+    "published": "2026-12-29",
+    "tag": "Injury"
+   },
+   "NO@ATL": {
+    "text": "Tyler Shough is out for New Orleans and Michael Penix Jr. is on IR for Atlanta, which scores 18.1 points a game. Backup QB bowl!",
+    "source": "https://statz.ai/nfl/games/1101/saints-at-falcons",
+    "published": "2026-12-28",
+    "tag": "Injury"
+   },
+   "NYG@DAL": {
+    "text": "Dallas scores 28.8 points a game and gives up 29.8, 31st in the NFL. Defense is optional at AT&T Stadium.",
+    "source": "https://statz.ai/nfl/games/1103/giants-at-cowboys",
+    "published": "2026-12-28",
+    "tag": "Cold"
+   },
+   "PIT@TEN": {
+    "text": "The Titans have lost 18 straight to teams with a winning record. The 8-6-1 Steelers qualify. Barely.",
+    "source": "https://www.foxsports.com/nfl/week-17-pittsburgh-steelers-vs-tennessee-titans-jan-03-2027-game-boxscore-11332",
+    "published": "2026-12-30",
+    "tag": "Trend"
+   },
+   "SEA@CAR": {
+    "text": "The over has hit in each of Carolina's last eight home games. Bryce Young has 31 TD passes, so bring a calculator.",
+    "source": "https://www.foxsports.com/nfl/week-17-seattle-seahawks-vs-carolina-panthers-jan-03-2027-game-boxscore-11330?tab=matchupv2",
+    "published": "2026-12-30",
+    "tag": "Trend"
+   },
+   "LV@ARI": {
+    "text": "Arizona allows an NFL-worst 30.9 points a game and is 1-6 at home. Not exactly a desert fortress.",
+    "source": "https://www.thescore.com/nfl/event/140829",
+    "published": "2026-12-30",
+    "tag": "Cold"
+   },
+   "DET@CHI": {
+    "text": "Detroit leads the NFL in sacks (54) and total yards (403.3 a game). The Bears have won five of six anyway. Grab the popcorn.",
+    "source": "https://statz.ai/nfl/games/1109/lions-at-bears",
+    "published": "2026-12-28",
+    "tag": "Hot"
+   },
+   "PHI@SF": {
+    "text": "Jalen Hurts is out, so Tanner McKee starts for an Eagles team on a four-game skid and last in total offense. The 49ers are 13-2.",
+    "source": "https://www.newsweek.com/sports/nfl/eagles-head-coach-nick-sirianni-names-starting-qb-for-49ers-matchup-12884494",
+    "published": "2026-12-28",
+    "tag": "Injury"
+   },
+   "DEN@NE": {
+    "text": "Denver is 11-1 as a favorite over its last 12 games. New England is fresh off a 34-0 loss to the Jets. Prime time, everybody!",
+    "source": "https://www.foxsports.com/nfl/week-17-denver-broncos-vs-new-england-patriots-jan-03-2027-game-boxscore-11327",
+    "published": "2026-12-30",
+    "tag": "Storyline"
+   },
+   "HOU@GB": {
+    "text": "Houston ranks 31st in rushing and Green Bay ranks 32nd. Monday night at Lambeau, nobody's handing it off.",
+    "source": "https://statz.ai/nfl/games/1111/texans-at-packers",
+    "published": "2026-12-28",
+    "tag": "Cold"
+   }
   }
  },
- "updatedAt": "2026-12-27T15:12:51+00:00"
+ "updatedAt": "2026-12-30T15:23:52+00:00"
 }
